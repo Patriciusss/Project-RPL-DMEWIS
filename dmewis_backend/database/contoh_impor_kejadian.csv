@@ -1,0 +1,11 @@
+judul,jenis,tingkat,wilayah,waktu_kejadian,lintang,bujur,deskripsi,sumber
+Banjir genangan di Kota Makassar,Banjir,Sedang,Kota Makassar,2026-12-01 07:30,-5.14,119.41,Genangan setinggi 30 cm (simulasi),Data simulasi CSV
+Gempa bumi M4.8 di Kabupaten Gowa,Gempa Bumi,Rendah,Kabupaten Gowa,2026-12-02 03:10,-5.33,119.72,Getaran terasa ringan (simulasi),Data simulasi CSV
+Longsor di Kabupaten Garut,Tanah Longsor,Tinggi,Kabupaten Garut,2026-12-03 16:45,-7.22,107.91,Jalan desa tertutup material (simulasi),Data simulasi CSV
+Angin puting beliung di Kota Malang,Angin Puting Beliung,Rendah,Kota Malang,2026-12-04 14:20,-7.97,112.63,Atap rumah rusak (simulasi),Data simulasi CSV
+Kekeringan di Kabupaten Bone,Kekeringan,Sedang,Kabupaten Bone,2026-12-05 09:00,-4.55,120.31,Sumur warga mengering (simulasi),Data simulasi CSV
+Banjir rob di Kota Padang,Banjir,Tinggi,Kota Padang,2026-12-06 05:50,-0.95,100.36,Air pasang merendam pesisir (simulasi),Data simulasi CSV
+Kebakaran lahan di Kabupaten Kampar,Kebakaran Hutan dan Lahan,Tinggi,Kabupaten Kampar,2026-12-07 13:15,0.34,101.02,Titik api di lahan gambut (simulasi),Data simulasi CSV
+Erupsi kecil Gunung Semeru,Letusan Gunung Api,Sedang,Kabupaten Lumajang,2026-12-08 06:40,-8.11,112.92,Awan panas guguran (simulasi),Data simulasi CSV
+BARIS TIDAK VALID - lintang di luar rentang,Banjir,Sedang,Kota Makassar,2026-12-09 08:00,95,119.43,Lintang 95 melanggar FR-12,Data simulasi CSV
+BARIS TIDAK VALID - jenis tidak dikenal,Meteor Jatuh,Tinggi,Kota Makassar,2026-12-09 09:00,-5.15,119.43,Jenis tidak ada di data master,Data simulasi CSV
